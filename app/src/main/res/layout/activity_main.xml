@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Judul -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Aplikasi Belanja Online"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Nama Pembeli -->
+        <EditText
+            android:id="@+id/edtNamaPembeli"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nama Pembeli"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Nama Produk -->
+        <EditText
+            android:id="@+id/edtNamaProduk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nama Produk"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Harga -->
+        <EditText
+            android:id="@+id/edtHarga"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Harga Satuan"
+            android:inputType="number"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Jumlah -->
+        <EditText
+            android:id="@+id/edtJumlah"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Jumlah Barang"
+            android:inputType="number"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Spinner Kota -->
+        <Spinner
+            android:id="@+id/spKota"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- RadioGroup Member -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Jenis Pelanggan"
+            android:textStyle="bold"
+            android:layout_marginBottom="5dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgMember"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="15dp">
+
+            <RadioButton
+                android:id="@+id/rbMember"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Member"/>
+
+            <RadioButton
+                android:id="@+id/rbNonMember"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Non Member"/>
+        </RadioGroup>
+
+        <!-- Tombol -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="20dp">
+
+            <Button
+                android:id="@+id/btnHitung"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hitung"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#4CAF50"/>
+
+            <Button
+                android:id="@+id/btnReset"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Reset"
+                android:layout_marginStart="10dp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#F44336"/>
+
+        </LinearLayout>
+
+        <!-- Hasil -->
+        <TextView
+            android:id="@+id/txtHasil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hasil transaksi akan tampil di sini"
+            android:textSize="16sp"
+            android:padding="10dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
